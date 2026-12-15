@@ -1,0 +1,8 @@
+# Real Magic 3D — Unofficial Interactive WebGL Concept
+
+> Unofficial interactive 3D WebGL concept and frontend motion study created by Vishwak Pullepu (Viswak Pullepu / Vishwak Naidu). Not affiliated with The Coca-Cola Company.
+
+## Links
+- [Live Concept](https://reddietcoke.vercel.app/): Interactive 3D beverage can WebGL showcase.
+- [Source Code](https://github.com/viswakpullepu/coca-cola-real-magic-3d): Public GitHub repository.
+- [Author Portfolio](https://www.vishwak.tech/): Vishwak Pullepu official portfolio hub.
